@@ -45,8 +45,8 @@
     {
       "id": 1,
       "name": "Sân A1",
-      "stadium": "Victory Badminton",
-      "address": "Quận Bình Thạnh, TP.HCM",
+      "stadium": "Victory Badminton Center",
+      "address": "12 Nguyễn Văn Linh, Quận 7, TP.HCM",
       "pricePerHour": 120000,
       "type": "Indoor",
       "status": "available",
@@ -55,8 +55,8 @@
     {
       "id": 2,
       "name": "Sân B2",
-      "stadium": "Hoàng Long Sport",
-      "address": "TP. Thủ Đức",
+      "stadium": "Sky Sport Center",
+      "address": "25 Võ Văn Ngân, TP. Thủ Đức",
       "pricePerHour": 150000,
       "type": "VIP",
       "status": "available",
@@ -73,7 +73,9 @@
       "startTime": "18:00",
       "endTime": "20:00",
       "totalPrice": 240000,
-      "status": "confirmed"
+      "paymentMethod": "MoMo",
+      "paymentStatus": "Paid",
+      "status": "Confirmed"
     },
     {
       "id": 2,
@@ -83,26 +85,9 @@
       "startTime": "19:00",
       "endTime": "21:00",
       "totalPrice": 300000,
-      "status": "pending"
-    }
-  ],
-
-  "payments": [
-    {
-      "id": 1,
-      "bookingId": 1,
-      "method": "MoMo",
-      "amount": 240000,
-      "paymentDate": "2026-07-08T10:30:00Z",
-      "status": "paid"
-    },
-    {
-      "id": 2,
-      "bookingId": 2,
-      "method": "ZaloPay",
-      "amount": 300000,
-      "paymentDate": "2026-07-09T15:20:00Z",
-      "status": "paid"
+      "paymentMethod": "ZaloPay",
+      "paymentStatus": "Pending",
+      "status": "Pending"
     }
   ],
 
@@ -112,7 +97,7 @@
       "userId": 1,
       "courtId": 1,
       "rating": 5,
-      "comment": "Sân đẹp, sạch sẽ, nhân viên nhiệt tình.",
+      "comment": "Sân sạch sẽ, ánh sáng tốt, nhân viên thân thiện.",
       "reviewDate": "2026-07-10"
     },
     {
@@ -120,7 +105,7 @@
       "userId": 2,
       "courtId": 2,
       "rating": 4,
-      "comment": "Giá hợp lý, sân thoáng mát.",
+      "comment": "Giá hợp lý, sân đẹp, sẽ quay lại lần sau.",
       "reviewDate": "2026-07-11"
     }
   ]
